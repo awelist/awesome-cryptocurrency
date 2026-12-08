@@ -49,6 +49,7 @@
 - **[Trust Wallet](https://trustwallet.com/)** - A mobile wallet supporting a wide range of cryptocurrencies and tokens.
 - **[MetaMask](https://metamask.io/)** - A browser extension wallet for Ethereum and ERC-20 tokens.
 - **[Exodus](https://www.exodus.com/)** - A desktop and mobile wallet with a built-in exchange feature.
+- **[IMBA Wallet](https://imbawallet.com/)** - Multi-chain crypto spending platform (USDT, TON, BTC) with virtual Visa/Mastercard cards (Apple Pay & Google Pay), 150+ country travel eSIMs, 20,000+ digital gift cards, Telegram Mini App, and MIT Ed25519 Agent API/MCP.
 
 ## Exchanges
 
