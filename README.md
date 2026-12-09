@@ -34,6 +34,7 @@
 - **[Messari](https://messari.io/)** - A research and data platform for crypto assets, offering insights into projects and market trends.
 - **[Investopedia Cryptocurrency Guide](https://www.investopedia.com/terms/c/cryptocurrency.asp)** - An in-depth guide covering the basics of cryptocurrency.
 - **[DeFi Pulse](https://defipulse.com/)** - A dashboard tracking DeFi (Decentralized Finance) projects and tokens.
+- **[XMRList](https://xmrlist.com/)** - A directory of businesses and services that accept Monero (XMR), with KYC policies, .onion addresses, uptime checks and scam warnings.
 
 ## Guides and Getting Started
 
