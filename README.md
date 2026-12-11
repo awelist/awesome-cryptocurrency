@@ -49,6 +49,7 @@
 - **[Trust Wallet](https://trustwallet.com/)** - A mobile wallet supporting a wide range of cryptocurrencies and tokens.
 - **[MetaMask](https://metamask.io/)** - A browser extension wallet for Ethereum and ERC-20 tokens.
 - **[Exodus](https://www.exodus.com/)** - A desktop and mobile wallet with a built-in exchange feature.
+- **[Gem Wallet](https://gemwallet.com/)** - An open-source, self-custodial mobile wallet for iOS and Android supporting many blockchains, with built-in swaps and staking.
 
 ## Exchanges
 
