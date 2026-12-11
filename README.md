@@ -97,6 +97,7 @@
 - **[Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook)** - An open-source book by Andreas M. Antonopoulos.
 - **[CoinDesk Learn](https://www.coindesk.com/learn/)** - Offers articles and tutorials on various aspects of cryptocurrency.
 - **[Binance Academy](https://academy.binance.com/)** - Educational content on blockchain, cryptocurrencies, and trading.
+- **[Desk Notes: Crypto Exchange Checklists](https://pautadesk.xyz/guides/before-you-sign-up/)** - A practical checklist for evaluating a crypto exchange before opening an account, covering jurisdiction, fees, custody, security, and withdrawal controls.
 - **[CryptoZombies](https://cryptozombies.io/)** - A gamified platform for learning smart contract development.
 
 ## Books
