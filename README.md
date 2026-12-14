@@ -83,6 +83,7 @@
 - **[MetaMask Developer Docs](https://docs.metamask.io/)** - Documentation for building dApps with MetaMask.
 - **[Truffle Suite](https://trufflesuite.com/)** - A development framework for Ethereum smart contracts.
 - **[Solidity](https://soliditylang.org/)** - The programming language for writing smart contracts on Ethereum.
+- **[CryptoRill](https://cryptorill.com)** - Crypto market data API and framework-agnostic UI components for building crypto applications.
 
 ## Security and Privacy
 
