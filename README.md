@@ -75,6 +75,7 @@
 - **[Messari Crypto Screener](https://messari.io/screener)** - A tool for filtering and analyzing crypto assets.
 - **[Sharpe](https://www.sharpe.ai/)** - AI-driven crypto trading intelligence for derivatives positioning, DEX flow, narrative rotation, and on-chain risk.
 - **[Pharos](https://pharos.watch/)** - Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
+- **[AutoCat](https://autocatsol.com/)** - A free Solana toolkit that reads public data in the browser: token scans with pool depth and slippage, a contract-risk score, bundler and sniper wallet views, and LP burn checks, with no wallet connection and no sign-up.
 
 ## Crypto Development
 
