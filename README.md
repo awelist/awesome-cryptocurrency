@@ -70,6 +70,7 @@
 ## Market Data and Analytics
 
 - **[TradingView](https://www.tradingview.com/)** - A platform for advanced charting and market analysis.
+- **[CoinOrbit](https://orbit.biyijia.com/en/bitcoin-crashes)** - Compares Bitcoin drawdowns and recovery times measured from both peaks and lows, with downloadable data.
 - **[CryptoCompare](https://www.cryptocompare.com/)** - A platform for comparing cryptocurrency prices, market data, and analytics.
 - **[Glassnode](https://glassnode.com/)** - Provides on-chain data and metrics for various cryptocurrencies.
 - **[IntoTheBlock](https://app.intotheblock.com/)** - An analytics platform offering insights into crypto markets and trends.
