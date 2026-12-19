@@ -76,6 +76,7 @@
 - **[Messari Crypto Screener](https://messari.io/screener)** - A tool for filtering and analyzing crypto assets.
 - **[Sharpe](https://www.sharpe.ai/)** - AI-driven crypto trading intelligence for derivatives positioning, DEX flow, narrative rotation, and on-chain risk.
 - **[Pharos](https://pharos.watch/)** - Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
+- **[TrikalD](https://trikaldai.com)** - AI on-chain intelligence terminal tracking whale flows and exchange movements, with timestamped alerts graded after 24 hours, failures included, for observational research rather than investment advice.
 
 ## Crypto Development
 
