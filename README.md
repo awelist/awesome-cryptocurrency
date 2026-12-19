@@ -93,6 +93,8 @@
 - **[Wasabi Wallet](https://wasabiwallet.io/)** - A privacy-focused Bitcoin wallet with built-in coin mixing.
 - **[CoinJoin](https://en.bitcoin.it/wiki/CoinJoin)** - A method for increasing privacy in Bitcoin transactions.
 
+- **[Lanova AlphaPulse](https://lanovacrypto.com/check/)** - Free new-coin safety scanner with PASS / VETOED / NOT CHECKED verdicts.
+
 ## Educational Resources
 
 - **[Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook)** - An open-source book by Andreas M. Antonopoulos.
