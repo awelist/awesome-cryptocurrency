@@ -99,6 +99,7 @@
 - **[CoinDesk Learn](https://www.coindesk.com/learn/)** - Offers articles and tutorials on various aspects of cryptocurrency.
 - **[Binance Academy](https://academy.binance.com/)** - Educational content on blockchain, cryptocurrencies, and trading.
 - **[CryptoZombies](https://cryptozombies.io/)** - A gamified platform for learning smart contract development.
+- [TokenScout](https://www.tokenscout.tech) - Beginner-friendly crypto guides on safety, wallets, and scam checks.
 
 ## Books
 
