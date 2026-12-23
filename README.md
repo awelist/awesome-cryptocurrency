@@ -58,6 +58,7 @@
 - **[Kraken](https://www.kraken.com/)** - A trusted exchange known for its robust security measures and variety of trading options.
 - **[Uniswap](https://uniswap.org/)** - A leading decentralized exchange (DEX) for trading ERC-20 tokens.
 - **[PancakeSwap](https://pancakeswap.finance/)** - A popular DEX on the Binance Smart Chain with low fees and a variety of token offerings.
+- **[SwapRoute](https://botshelfvampire.com/swaproute/)** - A non-custodial swap interface for same-chain and cross-chain swaps, including USDT on Ethereum (ERC-20) and TRON (TRC-20); users sign each swap in their own wallet, with no account or KYC, a flat 0.25% fee, and the live rate and minimum received shown before signing.
 
 ## Mining
 
