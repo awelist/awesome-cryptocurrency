@@ -58,6 +58,7 @@
 - **[Kraken](https://www.kraken.com/)** - A trusted exchange known for its robust security measures and variety of trading options.
 - **[Uniswap](https://uniswap.org/)** - A leading decentralized exchange (DEX) for trading ERC-20 tokens.
 - **[PancakeSwap](https://pancakeswap.finance/)** - A popular DEX on the Binance Smart Chain with low fees and a variety of token offerings.
+- **[SwapRoute](https://botshelfvampire.github.io/)** - A non-custodial swap site where users sign each swap in their own wallet, covering same-chain, cross-chain, Solana, Sui, Aptos, TON, Cosmos Hub and Bitcoin (BTC to LTC) swaps, with a 0.25% fee.
 
 ## Mining
 
