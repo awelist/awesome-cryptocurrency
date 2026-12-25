@@ -66,6 +66,7 @@
 - **[CGMiner](https://github.com/ckolivas/cgminer)** - An open-source mining software supporting multiple cryptocurrencies.
 - **[Kryptex](https://www.kryptex.org/)** - A tool for mining cryptocurrency on your computer and getting paid in Bitcoin.
 - **[WhatToMine](https://whattomine.com/)** - A popular tool for calculating the profitability of mining various cryptocurrencies.
+- **[Block Zero (BLOZ)](https://bloz.org/)** - An independent RandomX proof-of-work chain on Bitcoin Core code (MIT) that can be mined on a regular CPU.
 
 ## Market Data and Analytics
 
