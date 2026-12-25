@@ -76,6 +76,7 @@
 - **[Messari Crypto Screener](https://messari.io/screener)** - A tool for filtering and analyzing crypto assets.
 - **[Sharpe](https://www.sharpe.ai/)** - AI-driven crypto trading intelligence for derivatives positioning, DEX flow, narrative rotation, and on-chain risk.
 - **[Pharos](https://pharos.watch/)** - Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
+- **[Crypto Papi](https://cryptopapi.dev/)** - Crypto price API with current and historical prices as a median across the exchanges it follows, in 170+ fiat currencies, plus OHLCV candles, central-bank FX rates and a read-only MCP server.
 
 ## Crypto Development
 
