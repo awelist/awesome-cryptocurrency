@@ -92,6 +92,7 @@
 - **[Elliptic](https://www.elliptic.co/)** - Offers crypto compliance and risk management solutions.
 - **[Wasabi Wallet](https://wasabiwallet.io/)** - A privacy-focused Bitcoin wallet with built-in coin mixing.
 - **[CoinJoin](https://en.bitcoin.it/wiki/CoinJoin)** - A method for increasing privacy in Bitcoin transactions.
+- **[DeFi Due Diligence checklist](https://defi-due-diligence.com/tools/defi-due-diligence-checklist/)** - A printable checklist for reviewing a DeFi protocol's contracts, admin keys, audits, team, legal entity and incident history, with a source for each check.
 
 ## Educational Resources
 
