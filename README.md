@@ -58,6 +58,7 @@
 - **[Kraken](https://www.kraken.com/)** - A trusted exchange known for its robust security measures and variety of trading options.
 - **[Uniswap](https://uniswap.org/)** - A leading decentralized exchange (DEX) for trading ERC-20 tokens.
 - **[PancakeSwap](https://pancakeswap.finance/)** - A popular DEX on the Binance Smart Chain with low fees and a variety of token offerings.
+- **[StarGate](https://stargate.zone/)** - A Telegram bot and web app for swapping Telegram Stars for crypto, and crypto between networks.
 
 ## Mining
 
