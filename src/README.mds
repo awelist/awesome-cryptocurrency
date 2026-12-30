@@ -1,81 +1,82 @@
 doc "Awesome Cryptocurrency" {
   badges []
-  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
   | > A curated list of awesome resources, tools, guides, and communities for cryptocurrency. This list covers everything from general information and investing to wallets, exchanges, mining, and development.
 
 toc = auto
   section "General Resources" {
-    | - **[CoinGecko](https://www.coingecko.com/)** - A comprehensive platform for tracking cryptocurrency prices, volumes, and market data.
-    | - **[CoinMarketCap](https://coinmarketcap.com/)** - A popular site for cryptocurrency prices, market cap rankings, and information on thousands of cryptocurrencies.
-    | - **[Messari](https://messari.io/)** - A research and data platform for crypto assets, offering insights into projects and market trends.
-    | - **[Investopedia Cryptocurrency Guide](https://www.investopedia.com/terms/c/cryptocurrency.asp)** - An in-depth guide covering the basics of cryptocurrency.
-    | - **[DeFi Pulse](https://defipulse.com/)** - A dashboard tracking DeFi (Decentralized Finance) projects and tokens.
+    | - [CoinGecko](https://www.coingecko.com/) – A comprehensive platform for tracking cryptocurrency prices, volumes, and market data.
+    | - [CoinMarketCap](https://coinmarketcap.com/) – A popular site for cryptocurrency prices, market cap rankings, and information on thousands of cryptocurrencies.
+    | - [Messari](https://messari.io/) – A research and data platform for crypto assets, offering insights into projects and market trends.
+    | - [Investopedia Cryptocurrency Guide](https://www.investopedia.com/terms/c/cryptocurrency.asp) – An in-depth guide covering the basics of cryptocurrency.
+    | - [DeFi Pulse](https://defipulse.com/) – A dashboard tracking DeFi (Decentralized Finance) projects and tokens.
   }
 
   section "Guides and Getting Started" {
-    | - **[What Is Cryptocurrency?](https://www.investopedia.com/terms/c/cryptocurrency.asp)** - An introductory guide explaining the basics of cryptocurrency.
-    | - **[How to Buy Bitcoin](https://www.coinbase.com/learn/buying/how-to-buy-bitcoin)** - A beginner’s guide to purchasing Bitcoin.
-    | - **[Crypto Security Best Practices](https://bitcoin.org/en/secure-your-wallet)** - Tips for keeping your crypto assets safe.
-    | - **[Crypto Taxes Guide](https://www.coindesk.com/learn/cryptocurrency-tax-guide)** - A comprehensive guide to cryptocurrency taxes.
+    | - [What Is Cryptocurrency?](https://www.investopedia.com/terms/c/cryptocurrency.asp) – An introductory guide explaining the basics of cryptocurrency.
+    | - [How to Buy Bitcoin](https://www.coinbase.com/learn/buying/how-to-buy-bitcoin) – A beginner’s guide to purchasing Bitcoin.
+    | - [Crypto Security Best Practices](https://bitcoin.org/en/secure-your-wallet) – Tips for keeping your crypto assets safe.
+    | - [Crypto Taxes Guide](https://www.coindesk.com/learn/cryptocurrency-tax-guide) – A comprehensive guide to cryptocurrency taxes.
   }
 
   section "Crypto Wallets" {
-    | - **[Ledger Nano](https://www.ledger.com/)** - A popular hardware wallet for securely storing various cryptocurrencies.
-    | - **[Trezor](https://trezor.io/)** - Another trusted hardware wallet for secure crypto storage.
-    | - **[Trust Wallet](https://trustwallet.com/)** - A mobile wallet supporting a wide range of cryptocurrencies and tokens.
-    | - **[MetaMask](https://metamask.io/)** - A browser extension wallet for Ethereum and ERC-20 tokens.
-    | - **[Exodus](https://www.exodus.com/)** - A desktop and mobile wallet with a built-in exchange feature.
-    | - **[Gem Wallet](https://gemwallet.com/)** - An open-source, self-custodial mobile wallet for iOS and Android supporting many blockchains, with built-in swaps and staking.
+    | - [Ledger Nano](https://www.ledger.com/) – A popular hardware wallet for securely storing various cryptocurrencies.
+    | - [Trezor](https://trezor.io/) – Another trusted hardware wallet for secure crypto storage.
+    | - [Trust Wallet](https://trustwallet.com/) – A mobile wallet supporting a wide range of cryptocurrencies and tokens.
+    | - [MetaMask](https://metamask.io/) – A browser extension wallet for Ethereum and ERC-20 tokens.
+    | - [Exodus](https://www.exodus.com/) – A desktop and mobile wallet with a built-in exchange feature.
+    | - [Gem Wallet](https://gemwallet.com/) – An open-source, self-custodial mobile wallet for iOS and Android supporting many blockchains, with built-in swaps and staking.
   }
 
   section "Exchanges" {
-    | - **[Binance](https://www.binance.com/)** - One of the largest cryptocurrency exchanges globally, supporting a wide range of cryptocurrencies and trading pairs.
-    | - **[Coinbase](https://www.coinbase.com/)** - A user-friendly platform for buying, selling, and holding cryptocurrencies.
-    | - **[Kraken](https://www.kraken.com/)** - A trusted exchange known for its robust security measures and variety of trading options.
-    | - **[Uniswap](https://uniswap.org/)** - A leading decentralized exchange (DEX) for trading ERC-20 tokens.
-    | - **[PancakeSwap](https://pancakeswap.finance/)** - A popular DEX on the Binance Smart Chain with low fees and a variety of token offerings.
+    | - [Binance](https://www.binance.com/) – One of the largest cryptocurrency exchanges globally, supporting a wide range of cryptocurrencies and trading pairs.
+    | - [Coinbase](https://www.coinbase.com/) – A user-friendly platform for buying, selling, and holding cryptocurrencies.
+    | - [Kraken](https://www.kraken.com/) – A trusted exchange known for its robust security measures and variety of trading options.
+    | - [Uniswap](https://uniswap.org/) – A leading decentralized exchange (DEX) for trading ERC-20 tokens.
+    | - [PancakeSwap](https://pancakeswap.finance/) – A popular DEX on the Binance Smart Chain with low fees and a variety of token offerings.
   }
 
   section "Mining" {
-    | - **[NiceHash](https://www.nicehash.com/)** - A platform for mining and trading cryptocurrency using your computer’s processing power.
-    | - **[Slush Pool](https://slushpool.com/)** - The world’s oldest Bitcoin mining pool.
-    | - **[CGMiner](https://github.com/ckolivas/cgminer)** - An open-source mining software supporting multiple cryptocurrencies.
-    | - **[Kryptex](https://www.kryptex.org/)** - A tool for mining cryptocurrency on your computer and getting paid in Bitcoin.
-    | - **[WhatToMine](https://whattomine.com/)** - A popular tool for calculating the profitability of mining various cryptocurrencies.
+    | - [NiceHash](https://www.nicehash.com/) – A platform for mining and trading cryptocurrency using your computer’s processing power.
+    | - [Slush Pool](https://slushpool.com/) – The world’s oldest Bitcoin mining pool.
+    | - [CGMiner](https://github.com/ckolivas/cgminer) – An open-source mining software supporting multiple cryptocurrencies.
+    | - [Kryptex](https://www.kryptex.org/) – A tool for mining cryptocurrency on your computer and getting paid in Bitcoin.
+    | - [WhatToMine](https://whattomine.com/) – A popular tool for calculating the profitability of mining various cryptocurrencies.
   }
 
   section "Market Data and Analytics" {
-    | - **[TradingView](https://www.tradingview.com/)** - A platform for advanced charting and market analysis.
-    | - **[CryptoCompare](https://www.cryptocompare.com/)** - A platform for comparing cryptocurrency prices, market data, and analytics.
-    | - **[Glassnode](https://glassnode.com/)** - Provides on-chain data and metrics for various cryptocurrencies.
-    | - **[IntoTheBlock](https://app.intotheblock.com/)** - An analytics platform offering insights into crypto markets and trends.
-    | - **[Messari Crypto Screener](https://messari.io/screener)** - A tool for filtering and analyzing crypto assets.
-    | - **[Sharpe](https://www.sharpe.ai/)** - AI-driven crypto trading intelligence for derivatives positioning, DEX flow, narrative rotation, and on-chain risk.
-    | - **[Pharos](https://pharos.watch/)** - Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
+    | - [TradingView](https://www.tradingview.com/) – A platform for advanced charting and market analysis.
+    | - [CryptoCompare](https://www.cryptocompare.com/) – A platform for comparing cryptocurrency prices, market data, and analytics.
+    | - [Glassnode](https://glassnode.com/) – Provides on-chain data and metrics for various cryptocurrencies.
+    | - [IntoTheBlock](https://app.intotheblock.com/) – An analytics platform offering insights into crypto markets and trends.
+    | - [Messari Crypto Screener](https://messari.io/screener) – A tool for filtering and analyzing crypto assets.
+    | - [Sharpe](https://www.sharpe.ai/) – AI-driven crypto trading intelligence for derivatives positioning, DEX flow, narrative rotation, and on-chain risk.
+    | - [Pharos](https://pharos.watch/) – Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
+    | - [Arbitron Finance open data](https://arbitron.finance/data) – JSON and CSV datasets of live and historical cryptocurrency price gaps across 48 coins and 18 exchanges, with a daily Gap Index.
   }
 
   section "Crypto Development" {
-    | - **[Bitcoin Core](https://bitcoincore.org/)** - The reference implementation of Bitcoin software.
-    | - **[Ethereum Developer Portal](https://ethereum.org/en/developers/)** - A hub for resources and tools to build on the Ethereum network.
-    | - **[MetaMask Developer Docs](https://docs.metamask.io/)** - Documentation for building dApps with MetaMask.
-    | - **[Truffle Suite](https://trufflesuite.com/)** - A development framework for Ethereum smart contracts.
-    | - **[Solidity](https://soliditylang.org/)** - The programming language for writing smart contracts on Ethereum.
+    | - [Bitcoin Core](https://bitcoincore.org/) – The reference implementation of Bitcoin software.
+    | - [Ethereum Developer Portal](https://ethereum.org/en/developers/) – A hub for resources and tools to build on the Ethereum network.
+    | - [MetaMask Developer Docs](https://docs.metamask.io/) – Documentation for building dApps with MetaMask.
+    | - [Truffle Suite](https://trufflesuite.com/) – A development framework for Ethereum smart contracts.
+    | - [Solidity](https://soliditylang.org/) – The programming language for writing smart contracts on Ethereum.
   }
 
   section "Security and Privacy" {
-    | - **[Have I Been Pwned?](https://haveibeenpwned.com/)** - A tool to check if your email has been compromised in data breaches.
-    | - **[Chainalysis](https://www.chainalysis.com/)** - Provides blockchain analytics and compliance solutions.
-    | - **[Elliptic](https://www.elliptic.co/)** - Offers crypto compliance and risk management solutions.
-    | - **[Wasabi Wallet](https://wasabiwallet.io/)** - A privacy-focused Bitcoin wallet with built-in coin mixing.
-    | - **[CoinJoin](https://en.bitcoin.it/wiki/CoinJoin)** - A method for increasing privacy in Bitcoin transactions.
+    | - [Have I Been Pwned?](https://haveibeenpwned.com/) – A tool to check if your email has been compromised in data breaches.
+    | - [Chainalysis](https://www.chainalysis.com/) – Provides blockchain analytics and compliance solutions.
+    | - [Elliptic](https://www.elliptic.co/) – Offers crypto compliance and risk management solutions.
+    | - [Wasabi Wallet](https://wasabiwallet.io/) – A privacy-focused Bitcoin wallet with built-in coin mixing.
+    | - [CoinJoin](https://en.bitcoin.it/wiki/CoinJoin) – A method for increasing privacy in Bitcoin transactions.
   }
 
   section "Educational Resources" {
-    | - **[Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook)** - An open-source book by Andreas M. Antonopoulos.
-    | - **[CoinDesk Learn](https://www.coindesk.com/learn/)** - Offers articles and tutorials on various aspects of cryptocurrency.
-    | - **[Binance Academy](https://academy.binance.com/)** - Educational content on blockchain, cryptocurrencies, and trading.
-    | - **[CryptoZombies](https://cryptozombies.io/)** - A gamified platform for learning smart contract development.
+    | - [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook) – An open-source book by Andreas M. Antonopoulos.
+    | - [CoinDesk Learn](https://www.coindesk.com/learn/) – Offers articles and tutorials on various aspects of cryptocurrency.
+    | - [Binance Academy](https://academy.binance.com/) – Educational content on blockchain, cryptocurrencies, and trading.
+    | - [CryptoZombies](https://cryptozombies.io/) – A gamified platform for learning smart contract development.
   }
 
   section "Books" {
@@ -85,16 +86,16 @@ toc = auto
   }
 
   section "Podcasts and Videos" {
-    | - **[Unchained Podcast](https://unchainedpodcast.com/)** - Discussions on cryptocurrency and blockchain technology.
-    | - **[The Pomp Podcast](https://www.anthonypompliano.com/podcast/)** - Interviews with leaders in the crypto space.
-    | - **[Coin Bureau YouTube Channel](https://www.youtube.com/c/CoinBureau)** - Educational content on cryptocurrency.
+    | - [Unchained Podcast](https://unchainedpodcast.com/) – Discussions on cryptocurrency and blockchain technology.
+    | - [The Pomp Podcast](https://www.anthonypompliano.com/podcast/) – Interviews with leaders in the crypto space.
+    | - [Coin Bureau YouTube Channel](https://www.youtube.com/c/CoinBureau) – Educational content on cryptocurrency.
   }
 
   section "Community and Forums" {
-    | - **[Reddit: r/CryptoCurrency](https://www.reddit.com/r/CryptoCurrency/)** - A large community discussing all aspects of cryptocurrencies.
-    | - **[BitcoinTalk Forum](https://bitcointalk.org/)** - The original cryptocurrency forum founded by Satoshi Nakamoto.
-    | - **[Telegram: Crypto Chat](https://t.me/cryptochat)** - A Telegram group for general cryptocurrency discussions.
-    | - **[Discord: Crypto Community](https://discord.gg/cryptocurrency)** - A Discord server dedicated to cryptocurrency discussions.
+    | - [Reddit: r/CryptoCurrency](https://www.reddit.com/r/CryptoCurrency/) – A large community discussing all aspects of cryptocurrencies.
+    | - [BitcoinTalk Forum](https://bitcointalk.org/) – The original cryptocurrency forum founded by Satoshi Nakamoto.
+    | - [Telegram: Crypto Chat](https://t.me/cryptochat) – A Telegram group for general cryptocurrency discussions.
+    | - [Discord: Crypto Community](https://discord.gg/cryptocurrency) – A Discord server dedicated to cryptocurrency discussions.
   }
 
   section "Contribute" {
