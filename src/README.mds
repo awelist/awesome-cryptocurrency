@@ -54,6 +54,7 @@ toc = auto
     | - [Sharpe](https://www.sharpe.ai/) – AI-driven crypto trading intelligence for derivatives positioning, DEX flow, narrative rotation, and on-chain risk.
     | - [Pharos](https://pharos.watch/) – Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
     | - [Arbitron Finance open data](https://arbitron.finance/data) – JSON and CSV datasets of live and historical cryptocurrency price gaps across 48 coins and 18 exchanges, with a daily Gap Index.
+    | - [Crypto Outlooks](https://cryptooutlooks.com/) – Cryptocurrency market data and analytics covering derivatives, funding, open interest, liquidations, ETF flows, options, sentiment, and news attention, with historical analysis, a public record of algorithmic calls, and a read-only MCP server for AI assistants.
   }
 
   section "Crypto Development" {
